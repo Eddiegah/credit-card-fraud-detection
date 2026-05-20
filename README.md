@@ -16,11 +16,7 @@
 </div>
 
 ---
-## Dataset
 
-Due to GitHub file size limits, the dataset can be downloaded here:
-
-[Download Dataset](https://www.kaggle.com/datasets/edmundericgah/credit-card-fraud-detection-dataset)
 ## 🌟 What Is This Project About?
 
 > **"Every second, thousands of credit card transactions happen worldwide. But hidden among them… are fraudsters."**
@@ -158,8 +154,8 @@ The dataset contains transactions made by European cardholders in September 2013
 
 **Made with 💻 + ☕ + 🔥 by [YOUR NAME]**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/edmund-eric-gah-7432a7213/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eddiegah)
 
 ⭐ *If you found this project helpful, drop a star!* ⭐
 
